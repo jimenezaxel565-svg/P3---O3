@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distribución binomial - Turnos nocturnos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.plot.ly/plotly-3.1.0.min.js" charset="utf-8"></script>
+    <!-- MathJax para formatear matemáticas -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Probabilidad de que 5 trabajadores hagan turno nocturno</h1>
+        <div id="grafico" class="grafico"></div>
+        <div class="resultados">
+            <p><strong>Parámetros:</strong> \( n = 7 \), \( p = 0.4 \), \( q = 0.6 \).</p>
+            <p><strong>Resultado:</strong> \( P(X = 5) = \binom{7}{5} (0.4)^5 (0.6)^2 \approx 0.0774 \) (7.74%).</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
